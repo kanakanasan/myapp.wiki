@@ -1,1 +1,9 @@
-Welcome to the myapp wiki!
+描く事
+* 目指している姿
+* 課題解決
+* 気持ちよい心地よいインタラクションを
+- はじめての人へ
+- github
+- gulp
+- sass
+- VUE.js
